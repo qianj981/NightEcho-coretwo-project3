@@ -592,15 +592,20 @@ textarea { min-height: 130px; padding: 14px 16px; }
   padding: 8px 0 0;
 }
 
-/* Two-column book spread */
 .book {
-  width: 100%; max-width: 800px;
+  width: 100%; max-width: 900px;
   display: grid; grid-template-columns: 1fr 1fr;
   background: var(--card); border-radius: var(--r);
   overflow: hidden;
   border: none;
 }
 .book-spine { display: none; }
+
+.book-wrap {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 8px 0 0;
+  margin: 0 -80px;
+}
 
 .book-page {
   padding: 36px 32px 32px;
@@ -669,7 +674,7 @@ textarea { min-height: 130px; padding: 14px 16px; }
 /* Nav row */
 .book-nav {
   display: flex; align-items: center; justify-content: center;
-  gap: 28px; margin-top: 20px; width: 100%; max-width: 800px;
+  gap: 28px; margin-top: 20px; width: 100%; max-width: 900px;
 }
 .bnav {
   background: none; border: 1px solid var(--card2);
